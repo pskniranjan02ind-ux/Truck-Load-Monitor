@@ -111,7 +111,7 @@ Project Status
 Arduino-based hardware prototype with weight measurement, OLED monitoring, and push-button motor control.
 
 ## Prototype
-![Prototype](prototype.jpg)
+![Prototype](prototype.jpeg)
 
 ## Certificate
-![Certificate](certificate.jpg)
+![Certificate](certificate.jpeg)
