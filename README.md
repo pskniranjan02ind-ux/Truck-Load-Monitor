@@ -1,6 +1,6 @@
-Smart Truck Load Monitoring and Motorized Lift Control System
+# Smart Truck Load Monitoring and Motorized Lift Control System
 
-Project Overview
+# Project Overview
 
 The Smart Truck Load Monitoring and Motorized Lift Control System is an Arduino Nano-based project designed to measure truck load weight, display load information, and control a motorized lifting mechanism using push buttons.
 
@@ -8,7 +8,7 @@ The system uses a load cell and HX711 amplifier to measure weight. An OLED displ
 
 The motor is controlled using an L298N motor driver, with separate buttons for forward and backward movement.
 
-Features
+# Features
 
 - Real-time weight measurement using a load cell and HX711 module.
 - OLED display for monitoring load information.
@@ -18,47 +18,48 @@ Features
 - Push-button-controlled forward and backward motor movement.
 - Motor stops when neither button is pressed.
 
-Components Used
+# Components Used
 
-Component| Purpose
-Arduino Nano CH340| Main controller
-10 kg Load Cell| Weight measurement
-HX711 24-bit Module| Load cell signal amplifier
-0.96-inch OLED Display| Displaying system information
-L298N Motor Driver| Controlling motor direction and speed
-12V 10 RPM Gear Motor| Motorized lifting mechanism
-12V 1.3Ah Battery| Power supply
-LM2596 Buck Converter| Voltage regulation
-Push Button Switches| Forward and backward control
-Connecting Wires| Circuit connections
-Breadboard| Prototype circuit assembly
+| Component | Purpose |
+|-----------|---------|
+| Arduino Nano CH340 | Main controller |
+| 10 kg Load Cell | Weight measurement |
+| HX711 24-bit Module | Load cell signal amplifier |
+| 0.96-inch OLED Display | Displaying system information |
+| L298N Motor Driver | Controlling motor direction and speed |
+| 12V 10 RPM Gear Motor | Motorized lifting mechanism |
+| 12V 1.3Ah Battery | Power supply |
+| LM2596 Buck Converter | Voltage regulation |
+| Push Button Switches | Forward and backward control |
+| Connecting Wires | Circuit connections |
+| Breadboard | Prototype circuit assembly |
 
-Pin Connections
+# Pin Connections
 
-HX711 Load Cell Module
+### HX711 Load Cell Module
 
 - DOUT → Arduino D3
 - CLK → Arduino D2
 
-L298N Motor Driver
+### L298N Motor Driver
 
 - ENA → Arduino D5
 - IN1 → Arduino D6
 - IN2 → Arduino D7
 
-Push Buttons
+### Push Buttons
 
 - Forward Button → Arduino D8
 - Backward Button → Arduino D9
 
-OLED Display
+### OLED Display
 
 - SDA → Arduino A4
 - SCL → Arduino A5
 - VCC → Suitable supply voltage for the display module
 - GND → GND
 
-Working Principle
+# Working Principle
 
 1. The load cell senses the weight placed on the truck platform.
 2. The HX711 module converts the load-cell signal into readings that the Arduino can process.
@@ -70,7 +71,7 @@ Working Principle
 8. When no button is pressed, the motor stops.
 
 
-Code Configuration
+# Code Configuration
 
 The Arduino sketch uses these initial values:
 
@@ -81,15 +82,15 @@ The Arduino sketch uses these initial values:
 
 These are configured example values and should be calibrated and validated for the actual hardware.
 
-Project Code
+# Project Code
 
 The main Arduino program is available in:
 
-"Truck_Lift_System.ino"
+"code.ino"
 
 The program uses HX711 for weight measurement, Adafruit SSD1306 for OLED output, and Arduino digital/PWM pins for motor and button control.
 
-Important Notes
+# Important Notes
 
 - The torque calculation in this prototype is an approximation, not a measured motor torque.
 - The calibration factor and empty-drum weight must be adjusted for the actual setup.
@@ -97,7 +98,7 @@ Important Notes
 - The backward motor movement is not protected by the overload check in the current sketch.
 - This is an educational prototype, not a certified truck lifting safety system. Do not use it to lift real heavy loads without appropriate mechanical protection, limit switches, overload protection, and safety testing.
 
-Future Enhancements
+# Future Enhancements
 
 - Integrate ultrasonic distance measurement.
 - Add current monitoring using ACS712.
@@ -106,7 +107,7 @@ Future Enhancements
 - Improve overload protection and motor control.
 - Add data logging and monitoring features.
 
-Project Status
+# Project Status
 
 Arduino-based hardware prototype with weight measurement, OLED monitoring, and push-button motor control.
 
